@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mdshahinhossen.github.io/biodeen/sitemap.xml
