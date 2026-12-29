@@ -40,6 +40,20 @@ main{max-width:960px;margin:0 auto;padding:36px 20px 10px}
 .card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 2px 10px rgba(15,23,42,.06)}
 .card h2{font-size:18px;margin-bottom:8px;color:#1565C0}.card p{color:#475569;font-size:15px}
 .cta{text-align:center;margin:38px 0 8px}.cta a{display:inline-block;background:#2198F6;color:#fff;font-weight:700;padding:14px 32px;border-radius:999px;text-decoration:none}
+
+.hero-shot{width:min(240px,62vw);border-radius:34px;border:7px solid rgba(255,255,255,.9);box-shadow:0 22px 48px rgba(0,0,0,.32);margin-top:34px}
+.gallery{margin:44px 0 6px}.gallery h2,.links h2{text-align:center;font-size:clamp(22px,4vw,30px);color:#0F172A;margin-bottom:8px}
+.gallery .lead,.links .lead{text-align:center;color:#64748B;max-width:620px;margin:0 auto 22px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:8px 4px 20px;scroll-snap-type:x mandatory}
+.shots figure{flex:0 0 auto;width:196px;scroll-snap-align:center;text-align:center}
+.shots img{width:196px;height:auto;border-radius:28px;border:6px solid #0F172A;box-shadow:0 14px 32px rgba(15,23,42,.22);background:#fff}
+.shots figcaption{font-size:13px;color:#475569;margin-top:10px;line-height:1.5}
+.links{margin:40px 0 10px;background:linear-gradient(135deg,#EFF6FF,#fff);border:1px solid #DBEAFE;border-radius:24px;padding:30px 22px}
+.linkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.linkgrid a{display:block;background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:16px;text-decoration:none;transition:.2s}
+.linkgrid a:hover{border-color:#2198F6;transform:translateY(-2px);box-shadow:0 8px 20px rgba(33,152,246,.16)}
+.linkgrid b{color:#1565C0;display:block;margin-bottom:4px}.linkgrid span{color:#64748B;font-size:13px;line-height:1.5;display:block}
+.linkgrid a.current{outline:2px solid #2198F6;background:#EFF6FF}
 footer{text-align:center;padding:28px 20px 40px;color:#64748B;font-size:14px}footer a{color:#1565C0;text-decoration:none;margin:0 8px}
 </style>
 </head>
@@ -48,7 +62,7 @@ footer{text-align:center;padding:28px 20px 40px;color:#64748B;font-size:14px}foo
 <img src="icon-1024.png" alt="BioDeen app logo" width="96" height="96">
 <h1>বন্ধু ও পরিবারের সাথে সহজ চ্যাট</h1>
 <p class="sub">BioDeen — চ্যাট, অ্যালবাম আর QR প্রোফাইল, সব এক অ্যাপে</p>
-<a class="btn" href="https://wedeenpay.com/shopdeen/biodeen/">BioDeen মূল ওয়েবসাইট দেখুন →</a>
+<a class="btn" href="https://wedeenpay.com/shopdeen/biodeen/">BioDeen মূল ওয়েবসাইট দেখুন →</a><br><img class="hero-shot" src="shots/shot-1.jpg" alt="BioDeen অ্যাপের Home স্ক্রিন — Folders" width="540" height="1092" fetchpriority="high">
 </header>
 <main>
 <p class="intro">BioDeen চ্যাটে মেসেজ, ছবি, ভয়েস আর মজার স্টিকার পাঠান। কোন মেসেজ কে দেখবে, নোটিফিকেশনে কী দেখাবে — প্রাইভেসির নিয়ন্ত্রণ আপনার হাতেই।</p>
@@ -57,11 +71,23 @@ footer{text-align:center;padding:28px 20px 40px;color:#64748B;font-size:14px}foo
 <section class="card"><h2>🎭 স্টিকার ও ইফেক্ট</h2><p>অ্যানিমেটেড স্টিকার আর মেসেজ ইফেক্টে চ্যাট হোক মজার।</p></section>
 <section class="card"><h2>🛡️ প্রাইভেসি সেটিংস</h2><p>স্ক্রিনশট ব্লক, নোটিফিকেশন নিয়ন্ত্রণ, অ্যাপ লকসহ নিরাপত্তা ফিচার।</p></section>
 </div>
+<section class="gallery"><h2>BioDeen অ্যাপের ছবি</h2><p class="lead">আসল অ্যাপের Home ও Folders স্ক্রিন — নিজের ছবি, ভিডিও আর ডকুমেন্ট গুছিয়ে রাখুন।</p><div class="shots"><figure><picture><source srcset="shots/shot-1.webp" type="image/webp"><img src="shots/shot-1.jpg" alt="BioDeen Home — ছবি ও ভিডিওর ফোল্ডার" width="540" height="1092" loading="lazy"></picture><figcaption>নিজের মতো ফোল্ডার, Public/Private বেছে নিন</figcaption></figure>
+<figure><picture><source srcset="shots/shot-2.webp" type="image/webp"><img src="shots/shot-2.jpg" alt="BioDeen Folders — Social, Browser, Document Vault" width="540" height="1092" loading="lazy"></picture><figcaption>Social save, Browser, Document Vault এক জায়গায়</figcaption></figure>
+<figure><picture><source srcset="shots/shot-3.webp" type="image/webp"><img src="shots/shot-3.jpg" alt="BioDeen অ্যাপ — People ও Search" width="540" height="1092" loading="lazy"></picture><figcaption>মানুষ অনুযায়ী ছবি আর বাংলা-ইংরেজি সার্চ</figcaption></figure>
+<figure><picture><source srcset="shots/shot-4.webp" type="image/webp"><img src="shots/shot-4.jpg" alt="BioDeen Home স্ক্রিন — Map Folderসহ" width="540" height="1092" loading="lazy"></picture><figcaption>জায়গা অনুযায়ী ছবি Map Folder-এ</figcaption></figure></div></section>
+<section class="links"><h2>BioDeen সব জায়গায়</h2><p class="lead">BioDeen-এর প্রতিটা ওয়েবসাইট থেকে সবগুলোতে যাওয়া যায় — যেখান থেকেই শুরু করুন, পুরো BioDeen ঘুরে দেখুন।</p><div class="linkgrid"><a href="https://wedeenpay.com/shopdeen/biodeen/"><b>মূল ওয়েবসাইট</b><span>BioDeen অফিসিয়াল ওয়েবসাইট — সব ফিচার ও ডাউনলোড</span></a>
+<a href="https://biodeen.pages.dev/"><b>App পরিচিতি</b><span>BioDeen অ্যাপ পরিচিতি — চ্যাট, অ্যালবাম, প্রোফাইল</span></a>
+<a href="https://biodeen.netlify.app/"><b>QR প্রোফাইল</b><span>এক QR-এ সব লিংক ও পরিচয় শেয়ার করুন</span></a>
+<a href="https://biodeen.vercel.app/"><b>অ্যালবাম ও ফোল্ডার</b><span>ছবি-ভিডিও ফোল্ডারে গুছিয়ে রাখুন</span></a>
+<a href="https://mdshahinhossen.github.io/biodeen/" class=current aria-current=page><b>চ্যাট</b><span>বন্ধু ও পরিবারের সাথে সহজ চ্যাট</span></a>
+<a href="https://biodeen.web.app/"><b>ডাউনলোড গাইড</b><span>BioDeen কীভাবে শুরু করবেন — সহজ গাইড</span></a>
+<a href="https://biodeen.wasmer.app/"><b>প্রাইভেসি</b><span>আপনার তথ্য কে দেখবে, নিয়ন্ত্রণ আপনার হাতে</span></a>
+<a href="https://biodeen.edgeone.dev/"><b>নোট ও ডকুমেন্ট</b><span>নোট, রিমাইন্ডার আর কাগজপত্র গোছানো</span></a></div></section>
 <div class="cta"><a href="https://wedeenpay.com/shopdeen/biodeen/">BioDeen সম্পর্কে আরও জানুন</a></div>
 </main>
 <footer>
 <a href="https://wedeenpay.com/shopdeen/biodeen/">BioDeen Home</a>·<a href="https://wedeenpay.com/shopdeen/biodeen/privacy-policy.html">Privacy Policy</a>·<a href="https://wedeenpay.com/shopdeen/biodeen/terms.html">Terms</a>·<a href="https://wedeenpay.com/shopdeen/biodeen/data-safety.html">Data Safety</a>
-<p style="margin-top:10px">© BioDeen · Wedeen Pay</p>
+<p style="margin-top:14px;line-height:2"><a href="https://wedeenpay.com/shopdeen/biodeen/">মূল ওয়েবসাইট</a> · <a href="https://biodeen.pages.dev/">App পরিচিতি</a> · <a href="https://biodeen.netlify.app/">QR প্রোফাইল</a> · <a href="https://biodeen.vercel.app/">অ্যালবাম ও ফোল্ডার</a> · <a href="https://biodeen.web.app/">ডাউনলোড গাইড</a> · <a href="https://biodeen.wasmer.app/">প্রাইভেসি</a> · <a href="https://biodeen.edgeone.dev/">নোট ও ডকুমেন্ট</a></p><p style="margin-top:10px">© BioDeen · Wedeen Pay</p>
 </footer>
 </body>
 </html>
